@@ -775,6 +775,16 @@ INNER JOIN Pedido p
     ON c.idCliente = p.idCliente
 INNER JOIN Pagamento pg
     ON p.idPedido = pg.idPedido;
+    
+    /* ===========================================================
+   OBSERVAÇÃO
+
+   As Views foram desenvolvidas para disponibilizar somente
+   as informações necessárias para cada setor da empresa,
+   simplificando consultas e aumentando a segurança no acesso
+   aos dados.
+
+   =========================================================== */
  
 
 /* ===========================================================
@@ -878,6 +888,15 @@ END $$
 
 DELIMITER ;
 
+
+/* ===========================================================
+   TESTES DA TRIGGER
+
+   Os comandos abaixo são exemplos para validação da Trigger.
+   Execute-os individualmente durante os testes.
+
+   =========================================================== */
+   
 SELECT *
 FROM Cliente;
 
@@ -968,6 +987,18 @@ SELECT *
 FROM Pedido_Historico;
 
 
+/* ===========================================================
+   CONSIDERAÇÕES FINAIS
 
+   Este projeto reúne os principais conceitos estudados na
+   Formação em Banco de Dados da DIO, incluindo modelagem,
+   consultas SQL, índices, Stored Procedures, Views,
+   controle de acesso e Triggers.
+
+   O objetivo foi desenvolver uma solução organizada,
+   documentada e próxima de um cenário corporativo,
+   utilizando boas práticas de desenvolvimento em SQL.
+
+   =========================================================== */
 
 
